@@ -1,0 +1,21 @@
+test_bootstrap_constant (tests.AuditTests.test_bootstrap_constant) ... ok
+test_bootstrap_rejects_bad_series (tests.AuditTests.test_bootstrap_rejects_bad_series) ... ok
+test_cash_reconciliation (tests.AuditTests.test_cash_reconciliation) ... ok
+test_duplicate (tests.AuditTests.test_duplicate) ... ok
+test_fake_nav (tests.AuditTests.test_fake_nav) ... ok
+test_fill_at_signal (tests.AuditTests.test_fill_at_signal) ... ok
+test_future_feature (tests.AuditTests.test_future_feature) ... ok
+test_lot (tests.AuditTests.test_lot) ... ok
+test_marked_nav (tests.AuditTests.test_marked_nav) ... ok
+test_negative_cash (tests.AuditTests.test_negative_cash) ... ok
+test_out_of_order (tests.AuditTests.test_out_of_order) ... ok
+test_position_limit (tests.AuditTests.test_position_limit) ... ok
+test_same_day_sale (tests.AuditTests.test_same_day_sale) ... ok
+test_sell_without_holding (tests.AuditTests.test_sell_without_holding) ... ok
+test_stress (tests.AuditTests.test_stress) ... ok
+test_valid (tests.AuditTests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.016s
+
+OK
